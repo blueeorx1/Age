@@ -1,0 +1,4 @@
+project_id = "twatwcuccjymksmvswkf"
+
+[functions.review-callback]
+verify_jwt = false
